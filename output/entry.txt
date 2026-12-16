@@ -1,0 +1,11 @@
+REPLY-3 — 41-char subject / 2-line opener / 75-word body / Day-3 bump
+SUBJECT, pick 1 (≤41 chars, no !):
+1 {First}, {event} at {Company}?
+2 {Peer} cut {metric} {X}% — same?
+3 {Pain} costing {team} {hrs}h/wk?
+OPENER (fill <30s): Hi {First} — saw {trigger ≤8 words}. {Role}s at your stage usually hit {pain} right after.
+BODY: We help {role}s {outcome} in {days} days, without {feared cost}. {Peer}: {before}→{after} in {weeks} weeks. No rip-and-replace — sits on {tool in use}.
+CTA (one ask): Worth a look? Reply "send" for the 2-min teardown, no call. Wrong person? One name closes it.
+SEND Tue–Thu 8–10am their time. DAY-3, same thread (≤35 words): {First}, closing Friday. {Pain} not live? Reply "later", I check back next quarter. Live? "Send" gets it.
+FILLED: Maya, 3rd clinic at BrightSmile? Hi Maya — saw clinic #3 open. Ops leads hit rota gaps next. We fill shifts in 7 days, no agency fees. CareDental: 11 unfilled→2 in 3 weeks, on their rota sheet. Reply "send".
+Maya replies: "Send it."
